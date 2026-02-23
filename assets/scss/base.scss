@@ -2,9 +2,12 @@
 	padding: 0;
 	margin: 0;
 	box-sizing: border-box;
-	font-family: "Geologica", sans-serif;
+	font-family: "Mariupol", sans-serif;
 	text-decoration: none;
 	list-style: none;
+}
+:root {
+    --trans: all 0.3s linear;
 }
 .container {
 	width: 100%;
@@ -33,10 +36,7 @@
 		max-width: 1920px;
 	}
 }
-main {
-	padding-top: 120px;
-	overflow: hidden;
-}
+
 html {
 	scroll-behavior: smooth;
 }
@@ -69,148 +69,35 @@ img {
 	background: var(--color_black);
 }
 
-.btn {
-	padding: 12px 25px;
-	border-radius: 50px;
-	color: var(--color_white);
-	font-weight: 600;
-	font-size: 16px;
-	line-height: 100%;
-	letter-spacing: 0%;
-	border: none;
-	transition: var(--trans);
-	cursor: pointer;
-
-	&.btn_light {
-		background-color: var(--color_blue);
-	}
-
-	&.btn_dark {
-		background-color: var(--color_dark_blue);
-	}
+.btn_yellow{
+color: #FFF;
+font-family: Mariupol;
+font-size: 18px;
+font-style: normal;
+font-weight: 500;
+line-height: normal;	
+border-radius: 46px;
+background: #FFC64C;
+height: 40px;
+width: fit-content;
+padding-left: 24px;
+padding-right: 24px;
+display: flex;
+justify-content: center;
+align-items: center;
+cursor: pointer;
+transition: var(--trans);
+text-wrap: nowrap;
+border: none;
 }
-
-.input {
-	width: 271px;
-
-	input {
-		width: 100%;
-		background-color: var(--color_white);
-		padding: 15px 32px;
-		border-radius: 50px;
-		border: none;
-		font-weight: 400;
-		font-size: 16px;
-		line-height: 20px;
-		letter-spacing: 0%;
-		outline: none;
-
-		&::placeholder {
-			color: #A0A0A0;
-		}
-	}
-}
-
-.title {
-	font-weight: 600;
-	font-size: 38px;
-	line-height: 48px;
-	letter-spacing: 0%;
-	color: var(--color_dark_blue);
-	text-align: center;
-}
-
-@media (max-width: 1020px) {
-	main {
-		padding-top: 73px;
-	}
-
-	.btn {
-		padding: 8px 14px;
-		font-size: 14px;
-
-		&.btn_light:active {
-			border: none;
-			color: var(--color_white);
-			background-color: var(--color_dark_blue);
-		}
-
-		&.btn_dark:active {
-			border: none;
-			color: var(--color_white);
-			background-color: var(--color_blue);
-		}
-	}
-
-	.input {
-		width: 251px;
-
-		input {
-			padding: 11px 24px;
-			font-size: 14px;
-			line-height: 18px;
-		}
-	}
-
-	.title {
-		font-weight: 500;
-		font-size: 28px;
-		line-height: 35px;
-	}
-}
-
 
 @media (hover: hover) and (pointer: fine) {
+	.btn_yellow:hover{
+		background: #9090FF;
+	}
+	html .header-link:hover {
+		color: #9090FF;
+	 }
 	// тут писати ховери (вони будуть лише для десктопа)
-	.btn {
-		&.btn_light:hover {
-			background-color: var(--color_dark_blue);
-		}
-
-		&.btn_dark:hover {
-			background-color: var(--color_blue);
-		}
-
-		&:active {
-			border: 1px solid var(--color_dark_blue);
-			background-color: transparent !important;
-			color: var(--color_dark_blue);
-		}
-	}
-
-	.header-container .header-link:hover {
-		color: var(--color_blue);
-	}
-
-	.footer-container {
-		.footer-link:hover, .footer-social:hover {
-			color: var(--color_blue);
-		}
-	}
-
-	.contacts-section .contacts-list-item:hover {
-		background-color: var(--color_dark_blue);
-		color: var(--color_white);
-	}
-
-	.faq-section .faq-item-header:hover,
-	.universities-section .university-header:hover {
-		box-shadow: 0 0 0 2px var(--color_blue), 0px 6px 16px rgba(0, 0, 0, 0.25);
-	}
-
-	.universities-section .university-header:hover .university-btn {
-		img {
-			transform: rotate(90deg);
-		}
-	}
-
-	.universities-section .faculty-header:hover img {
-		transform: rotate(90deg);
-	}
-
-	.popup-container .close-btn:hover {
-		svg path {
-			fill: var(--color_blue);
-		}
-	}
+	
 }
