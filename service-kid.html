@@ -15,21 +15,617 @@
 </head>
 
 <body>
-    <script src="/assets/js/preloader.js"></script>
     <div class="header_component "></div>
 
-  <main></main>
+   <main>
+        <section class="hero" data-aos="zoom-out" data-aos-delay="400">
+            <div class="container_pd">
+                <video class="video" poster="/assets/img/hero-preview1.png" preload="metadata">
+                    <source src="/assets/video/video.mp4" type="video/mp4" />
+                    Ваш браузер не підтримує відео.
+                </video>
 
+                <button class="video-play" aria-label="Відтворити відео">
+                    <svg width="53" height="71" viewBox="0 0 53 71" fill="none">
+                        <path d="M52.5771 35.4147L0 70.8294L0 0L52.5771 35.4147Z" fill="#D9D9D9" fill-opacity="0.7" />
+                    </svg>
+                </button>
+            </div>
+        </section>
+
+
+        <section class="regions-section">
+            <div class="regions-section__bg">
+                <img class="desk" src="/assets/img/background-lines.png" alt="" aria-hidden="true">
+                <img class="mob" src="/assets/img/background-lines-mob.png" alt="" aria-hidden="true">
+            </div>
+            <div class="container">
+                <div class="swiper regions-swiper">
+                    <div class="swiper-wrapper" data-aos="fade-left" data-aos-duration="1500" data-aos-delay="0">
+
+                        <div class="swiper-slide">
+                            <div class="region-card">
+                                <img src="/assets/img/region1.png" alt="Чернівці" class="region-card__img" />
+                                <div class="region-card__body">
+                                   <h3 class="region-card__title">Наші бази:</h3>
+                                    <ul class="region-card__list">
+                                        <li class="region-card__list-item"><a href="#base">база 1</a></li>
+                                        <li class="region-card__list-item"><a href="#base">база 2</a></li>
+                                        <li class="region-card__list-item"><a href="#base">база 3</a></li>
+                                        <li class="region-card__list-item"><a href="#base">база 4</a></li>
+                                    </ul>
+                                    <p class="region-card__desc">Наш табір — це простір, у якому дитина відпочиває, знаходить друзів, пробує нове і повертається додому не “втомлена від відпочинку”, а наповнена.
+                                    </p>
+                                </div>
+                                <div class="region-card__region">Регіон 1</div>
+                            </div>
+                        </div>
+
+                       
+
+                    </div>
+                    <div class="swiper__controls">
+                        <div class="buttons" data-aos="fade-up">
+                            <div class="swiper-button-prev regions-swiper__prev">
+                                <svg width="43" height="21" viewBox="0 0 43 21" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M41.603 10.267C41.603 10.2932 41.603 10.3194 34.6993 10.6341C27.7956 10.9489 13.9882 11.5513 7.1311 12.1592C0.273993 12.7671 0.785592 13.3622 1.84437 14.047C7.25307 17.5449 11.2206 18.4855 11.5975 18.7829C14.1054 20.7622 4.82847 15.3542 1.52751 13.5004C0.457713 12.8996 1.23803 12.119 1.91382 11.6189C3.29603 10.7005 4.94145 9.22341 7.52808 6.64547C9.1971 5.11366 11.5897 3.12784 14.2087 0.99999"
+                                        stroke="white" stroke-width="2" stroke-linecap="round" />
+                                </svg>
+                            </div>
+                            <div class="swiper-button-next regions-swiper__next">
+                                <svg width="43" height="21" viewBox="0 0 43 21" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M1 9.94487C1 9.91868 1 9.89249 7.9037 9.57776C14.8074 9.26304 28.6148 8.66058 35.4719 8.05268C42.329 7.44478 41.8174 6.84969 40.7587 6.16495C35.35 2.66703 31.3824 1.7264 31.0055 1.42897C28.4976 -0.550308 37.7746 4.8577 41.0755 6.71148C42.1453 7.31227 41.365 8.09295 40.6892 8.59305C39.307 9.51144 37.6616 10.9885 35.0749 13.5664C33.4059 15.0983 31.0133 17.0841 28.3944 19.2119"
+                                        stroke="white" stroke-width="2" stroke-linecap="round" />
+                                </svg>
+
+                            </div>
+                        </div>
+                        <div class="swiper-pagination regions-swiper__pagination" data-aos="fade-up"></div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="base-detail" id="base">
+            <div class="base-detail__bg bg1">
+                <img src="/assets/img/background-shapes1.png" alt="" aria-hidden="true">
+            </div>
+            <div class="base-detail__bg bg2">
+                <img src="/assets/img/background-shapes2.png" alt="" aria-hidden="true">
+            </div>
+            <div class="container">
+                <div class="base-detail__inner" data-aos="zoom-in" data-aos-offset="400">
+
+                    <div class="base-detail__title">
+                        <h2 class="base-detail__name">База Іхтіс 2</h2>
+                        <p class="base-detail__region-label">РЕГІОН ВЕРХОВИНА</p>
+                    </div>
+
+                    <div class="base-detail__gallery">
+                        <div class="swiper gallery-swiper">
+                            <div class="swiper-wrapper">
+                                <div class="swiper-slide"><img src="/assets/img/base.jpg" alt="Фото 1"
+                                        class="gallery-img" data-lightbox-index="0" /></div>
+                                <div class="swiper-slide"><img src="/assets/img/base.jpg" alt="Фото 2"
+                                        class="gallery-img" data-lightbox-index="1" /></div>
+                                <div class="swiper-slide"><img src="/assets/img/base.jpg" alt="Фото 3"
+                                        class="gallery-img" data-lightbox-index="2" /></div>
+                                <div class="swiper-slide"><img src="/assets/img/base.jpg" alt="Фото 4"
+                                        class="gallery-img" data-lightbox-index="3" /></div>
+                                <div class="swiper-slide"><img src="/assets/img/base.jpg" alt="Фото 5"
+                                        class="gallery-img" data-lightbox-index="4" /></div>
+                                <div class="swiper-slide"><img src="/assets/img/base.jpg" alt="Фото 6"
+                                        class="gallery-img" data-lightbox-index="5" /></div>
+                                <div class="swiper-slide"><img src="/assets/img/base.jpg" alt="Фото 7"
+                                        class="gallery-img" data-lightbox-index="6" /></div>
+                                <div class="swiper-slide"><img src="/assets/img/base.jpg" alt="Фото 8"
+                                        class="gallery-img" data-lightbox-index="7" /></div>
+                            </div>
+                            <div class="buttons" data-aos="fade-up" data-aos-offset="0" data-aos-delay="300">
+                                <div class="swiper-button-prev gallery-swiper__prev">
+                                    <svg width="43" height="21" viewBox="0 0 43 21" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path
+                                            d="M41.603 10.267C41.603 10.2932 41.603 10.3194 34.6993 10.6341C27.7956 10.9489 13.9882 11.5513 7.1311 12.1592C0.273993 12.7671 0.785592 13.3622 1.84437 14.047C7.25307 17.5449 11.2206 18.4855 11.5975 18.7829C14.1054 20.7622 4.82847 15.3542 1.52751 13.5004C0.457713 12.8996 1.23803 12.119 1.91382 11.6189C3.29603 10.7005 4.94145 9.22341 7.52808 6.64547C9.1971 5.11366 11.5897 3.12784 14.2087 0.99999"
+                                            stroke="white" stroke-width="2" stroke-linecap="round" />
+                                    </svg>
+                                </div>
+                                <div class="swiper-button-next gallery-swiper__next">
+                                    <svg width="43" height="21" viewBox="0 0 43 21" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path
+                                            d="M1 9.94487C1 9.91868 1 9.89249 7.9037 9.57776C14.8074 9.26304 28.6148 8.66058 35.4719 8.05268C42.329 7.44478 41.8174 6.84969 40.7587 6.16495C35.35 2.66703 31.3824 1.7264 31.0055 1.42897C28.4976 -0.550308 37.7746 4.8577 41.0755 6.71148C42.1453 7.31227 41.365 8.09295 40.6892 8.59305C39.307 9.51144 37.6616 10.9885 35.0749 13.5664C33.4059 15.0983 31.0133 17.0841 28.3944 19.2119"
+                                            stroke="white" stroke-width="2" stroke-linecap="round" />
+                                    </svg>
+
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="base-detail__info">
+                        <div class="base-detail__text">
+                            <div class="base-detail__desc-wrap">
+                                <p class="base-detail__desc" id="baseDesc">
+                                    Наш табір — це простір, у якому дитина відпочиває, знаходить друзів, пробує нове і
+                                    повертається додому не "втомлена від відпочинку", а наповнена.
+                                    Наш табір — це простір, у якому дитина відпочиває, знаходить друзів, пробує нове і
+                                    повертається додому не "втомлена від відпочинку", а наповнена.
+                                    Наш табір — це простір, у якому дитина відпочиває, знаходить друзів, пробує нове і
+                                    повертається додому не "втомлена від відпочинку", а наповнена.
+                                </p>
+                                <button class="toggle-text" id="toggleDesc">Показати повний текст...</button>
+                            </div>
+                            <p class="base-detail__capacity">К-ть дітей в кімнаті: 5</p>
+                        </div>
+                        <button class="btn btn__purple">які тут зміни?</button>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="shifts-section">
+            <div class="container">
+                <div class="shifts-layout">
+
+                    <aside class="filters" data-aos="fade-right">
+                        <div class="filters__inner">
+                            <div class="filters__header">
+                                <h3 class="filters__title">ДЛЯ КОГО<br />ОБРАТИ ЗМІНУ?</h3>
+                                <p class="filters__hint">оберіть фільтри, які найкраще описують де вашій дитині точно
+                                    сподобається</p>
+                            </div>
+
+                            <div class="season-tabs">
+                                <button class="season-tab active">ЛІТО</button>
+                                <button class="season-tab">ЗИМА</button>
+                                <button class="season-tab">ВЕСНА</button>
+                                <button class="season-tab">ОСІНЬ</button>
+                            </div>
+                            <button class="btn__purple" id="filterBtn">показати всі</button>
+
+                            <div class="filters__popup" id="popup">
+                                <div class="filters__popup-box">
+
+                                    <div class="filter-group" data-aos="fade-up" data-aos-delay="300">
+                                        <h4 class="filter-group__label">Скільки дитині років?</h4>
+                                        <label class="checkbox-item">
+                                            <div class="checkbox"><svg width="17" height="13" viewBox="0 0 17 13"
+                                                    fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                    <path d="M1.00195 5.55396L6.78583 10.7457L14.9618 0.961914"
+                                                        stroke="#070738" stroke-width="3" />
+                                                </svg></div>
+                                            <input type="checkbox" checked /><span>9-10</span>
+                                        </label>
+                                        <label class="checkbox-item">
+                                            <div class="checkbox"><svg width="17" height="13" viewBox="0 0 17 13"
+                                                    fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                    <path d="M1.00195 5.55396L6.78583 10.7457L14.9618 0.961914"
+                                                        stroke="#070738" stroke-width="3" />
+                                                </svg></div><input type="checkbox" /><span>10-11</span>
+                                        </label>
+                                        <label class="checkbox-item">
+                                            <div class="checkbox"><svg width="17" height="13" viewBox="0 0 17 13"
+                                                    fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                    <path d="M1.00195 5.55396L6.78583 10.7457L14.9618 0.961914"
+                                                        stroke="#070738" stroke-width="3" />
+                                                </svg></div><input type="checkbox" /><span>11-12</span>
+                                        </label>
+                                    </div>
+
+                                    <div class="filter-group" data-aos="fade-up" data-aos-delay="300">
+                                        <h4 class="filter-group__label">Моя дитина буде<br />знаходитись тут:</h4>
+                                        <label class="checkbox-item">
+                                            <div class="checkbox"><svg width="17" height="13" viewBox="0 0 17 13"
+                                                    fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                    <path d="M1.00195 5.55396L6.78583 10.7457L14.9618 0.961914"
+                                                        stroke="#070738" stroke-width="3" />
+                                                </svg></div><input type="checkbox" checked /><span>БАЗА
+                                                1</span><span class="badge purple">є вільні місця!</span>
+                                        </label>
+                                        <label class="checkbox-item">
+                                            <div class="checkbox"><svg width="17" height="13" viewBox="0 0 17 13"
+                                                    fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                    <path d="M1.00195 5.55396L6.78583 10.7457L14.9618 0.961914"
+                                                        stroke="#070738" stroke-width="3" />
+                                                </svg></div><input type="checkbox" /><span>БАЗА 2</span><span
+                                                class="badge orange">sold out!</span>
+                                        </label>
+                                        <label class="checkbox-item">
+                                            <div class="checkbox"><svg width="17" height="13" viewBox="0 0 17 13"
+                                                    fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                    <path d="M1.00195 5.55396L6.78583 10.7457L14.9618 0.961914"
+                                                        stroke="#070738" stroke-width="3" />
+                                                </svg></div><input type="checkbox" /><span>БАЗА 3</span><span
+                                                class="badge purple">є вільні місця!</span>
+                                        </label>
+                                    </div>
+
+                                    <div class="filter-group" data-aos="fade-up" data-aos-delay="300">
+                                        <h4 class="filter-group__label">Моя дитина<br />лишиться на:</h4>
+                                        <label class="checkbox-item">
+                                            <div class="checkbox"><svg width="17" height="13" viewBox="0 0 17 13"
+                                                    fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                    <path d="M1.00195 5.55396L6.78583 10.7457L14.9618 0.961914"
+                                                        stroke="#070738" stroke-width="3" />
+                                                </svg></div><input type="checkbox" checked /><span>7
+                                                ДНІВ</span><span class="badge orange">sold out!</span>
+                                        </label>
+                                        <label class="checkbox-item">
+                                            <div class="checkbox"><svg width="17" height="13" viewBox="0 0 17 13"
+                                                    fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                    <path d="M1.00195 5.55396L6.78583 10.7457L14.9618 0.961914"
+                                                        stroke="#070738" stroke-width="3" />
+                                                </svg></div><input type="checkbox" /><span>9 ДНІВ</span>
+                                        </label>
+                                        <label class="checkbox-item">
+                                            <div class="checkbox"><svg width="17" height="13" viewBox="0 0 17 13"
+                                                    fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                    <path d="M1.00195 5.55396L6.78583 10.7457L14.9618 0.961914"
+                                                        stroke="#070738" stroke-width="3" />
+                                                </svg></div><input type="checkbox" /><span>13 ДНІВ</span>
+                                        </label>
+                                    </div>
+
+                                    <div class="filter-group" data-aos="fade-up" data-aos-delay="300">
+                                        <h4 class="filter-group__label">Тематичні зміни:</h4>
+                                        <label class="checkbox-item">
+                                            <div class="checkbox"><svg width="17" height="13" viewBox="0 0 17 13"
+                                                    fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                    <path d="M1.00195 5.55396L6.78583 10.7457L14.9618 0.961914"
+                                                        stroke="#070738" stroke-width="3" />
+                                                </svg></div><input type="checkbox" checked /><span>ОЛДИ</span>
+                                        </label>
+                                        <label class="checkbox-item">
+                                            <div class="checkbox"><svg width="17" height="13" viewBox="0 0 17 13"
+                                                    fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                    <path d="M1.00195 5.55396L6.78583 10.7457L14.9618 0.961914"
+                                                        stroke="#070738" stroke-width="3" />
+                                                </svg></div><input type="checkbox" /><span>АНГЛІЙСЬКА</span>
+                                        </label>
+                                        <label class="checkbox-item">
+                                            <div class="checkbox"><svg width="17" height="13" viewBox="0 0 17 13"
+                                                    fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                    <path d="M1.00195 5.55396L6.78583 10.7457L14.9618 0.961914"
+                                                        stroke="#070738" stroke-width="3" />
+                                                </svg></div><input type="checkbox" /><span>БІЗНЕС</span>
+                                        </label>
+                                    </div>
+
+                                    <div class="filter-group" data-aos="fade-up" data-aos-delay="300">
+                                        <h4 class="filter-group__label">Трансфер:</h4>
+                                        <label class="checkbox-item">
+                                            <div class="checkbox"><svg width="17" height="13" viewBox="0 0 17 13"
+                                                    fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                    <path d="M1.00195 5.55396L6.78583 10.7457L14.9618 0.961914"
+                                                        stroke="#070738" stroke-width="3" />
+                                                </svg></div><input type="checkbox" checked /><span>ТАК</span>
+                                        </label>
+                                        <label class="checkbox-item">
+                                            <div class="checkbox"><svg width="17" height="13" viewBox="0 0 17 13"
+                                                    fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                    <path d="M1.00195 5.55396L6.78583 10.7457L14.9618 0.961914"
+                                                        stroke="#070738" stroke-width="3" />
+                                                </svg></div><input type="checkbox" /><span>НІ</span>
+                                        </label>
+                                    </div>
+
+                                    <div class="filter-group" data-aos="fade-up" data-aos-delay="300">
+                                        <h4 class="filter-group__label">Бажаний місяць</h4>
+                                        <div class="selector">
+                                            <div class="input-selector select-wrapper">
+                                                <div class="select-box input_default" tabindex="0">
+                                                    <span class="selected">ЧЕРВЕНЬ</span>
+                                                    <svg width="6" height="9" viewBox="0 0 6 9" fill="none"
+                                                        xmlns="http://www.w3.org/2000/svg">
+                                                        <path
+                                                            d="M0.177164 0.17709C0.413406 -0.0589916 0.796381 -0.0590688 1.03257 0.17709L4.88251 4.02703C5.11855 4.26323 5.11855 4.64623 4.88251 4.88244L1.03258 8.73237C0.796382 8.96853 0.413407 8.96846 0.177165 8.73237C-0.0590646 8.49614 -0.0590434 8.11321 0.177165 7.87696L3.59881 4.45473L0.177164 1.0325C-0.0590441 0.796258 -0.0590653 0.41332 0.177164 0.17709Z"
+                                                            fill="#070738" />
+                                                    </svg>
+                                                </div>
+
+                                                <ul class="dropdown-list">
+                                                    <li class="dropdown-item" data-value="june">Червень</li>
+                                                    <li class="dropdown-item" data-value="july">Липень</li>
+                                                    <li class="dropdown-item" data-value="august">Серпень</li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="filter-group" data-aos="fade-up" data-aos-delay="300">
+                                        <h4 class="filter-group__label">Ціна</h4>
+                                        <div class="price-filter">
+                                            <div class="range-slider">
+                                                <input type="range" id="min-range" min="0" max="10000" value="2000"
+                                                    step="10">
+                                                <input type="range" id="max-range" min="0" max="10000" value="9000"
+                                                    step="10">
+                                                <div class="slider-background"></div>
+                                                <div class="slider-track slider-track"></div>
+                                            </div>
+
+                                            <div class="price-inputs">
+                                                <div class="input">
+                                                    <input type="text" id="min-input">
+                                                </div>
+                                                <div class="dash"></div>
+                                                <div class="input">
+                                                    <input type="text" id="max-input">
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <button class="btn__purple" id="filtersClose" data-aos="fade-up" data-aos-delay="300">застосувати
+                                        <span>фільтри</span></button>
+                                    <button class="btn__white" data-aos="fade-up" data-aos-delay="320">очистити <span>фільтри</span></button>
+                                </div>
+                            </div>
+
+                        </div>
+                    </aside>
+
+                    <div class="shifts-content">
+                        <div class="shifts-grid">
+                            <div class="shift-card" data-aos="flip-right">
+                                <div class="shift-card__info">
+                                    <p class="shift-card__label">Ліли на дачі <span>(13-17 років)</span></p>
+                                    <p class="shift-card__date">10/06/2026 - 20/06/2026 <br>(10 днів)</p>
+                                    <p class="shift-card__desc">Опис зміни, для кого вона, чим особлива.</p>
+                                    <div class="shift-card__price">2.000</div>
+                                    <img src="/assets/img/shift-card-photo.png" alt="Зміна" class="shift-card__img" />
+                                </div>
+                                <button class="btn__purple">забронювати зміну</button>
+                            </div>
+                            <div class="shift-card"  data-aos="flip-right">
+                                <div class="shift-card__info">
+                                    <p class="shift-card__label">Ліли на дачі <span>(13-17 років)</span></p>
+                                    <p class="shift-card__date">10/06/2026 - 20/06/2026 <br>(10 днів)</p>
+                                    <p class="shift-card__desc">Опис зміни, для кого вона, чим особлива.</p>
+                                    <div class="shift-card__price">2.000</div>
+                                    <img src="/assets/img/shift-card-photo.png" alt="Зміна" class="shift-card__img" />
+                                </div>
+                                <button class="btn__purple">забронювати зміну</button>
+                            </div>
+                            <div class="shift-card"  data-aos="flip-right">
+                                <div class="shift-card__info">
+                                    <p class="shift-card__label">Ліли на дачі <span>(13-17 років)</span></p>
+                                    <p class="shift-card__date">10/06/2026 - 20/06/2026 <br>(10 днів)</p>
+                                    <p class="shift-card__desc">Опис зміни, для кого вона, чим особлива.</p>
+                                    <div class="shift-card__price">2.000</div>
+                                    <img src="/assets/img/shift-card-photo.png" alt="Зміна" class="shift-card__img" />
+                                </div>
+                                <button class="btn__purple">забронювати зміну</button>
+                            </div>
+                            <div class="shift-card" data-aos="flip-right">
+                                <div class="shift-card__info">
+                                    <p class="shift-card__label">Ліли на дачі <span>(13-17 років)</span></p>
+                                    <p class="shift-card__date">10/06/2026 - 20/06/2026 <br>(10 днів)</p>
+                                    <p class="shift-card__desc">Опис зміни, для кого вона, чим особлива.</p>
+                                    <div class="shift-card__price">2.000</div>
+                                    <img src="/assets/img/shift-card-photo.png" alt="Зміна" class="shift-card__img" />
+                                </div>
+                                <button class="btn__purple">забронювати зміну</button>
+                            </div>
+                            <div class="shift-card" data-aos="flip-right">
+                                <div class="shift-card__info">
+                                    <p class="shift-card__label">Ліли на дачі <span>(13-17 років)</span></p>
+                                    <p class="shift-card__date">10/06/2026 - 20/06/2026 <br>(10 днів)</p>
+                                    <p class="shift-card__desc">Опис зміни, для кого вона, чим особлива.</p>
+                                    <div class="shift-card__price">2.000</div>
+                                    <img src="/assets/img/shift-card-photo.png" alt="Зміна" class="shift-card__img" />
+                                </div>
+                                <button class="btn__purple">забронювати зміну</button>
+                            </div>
+                            <div class="shift-card" data-aos="flip-right">
+                                <div class="shift-card__info">
+                                    <p class="shift-card__label">Ліли на дачі <span>(13-17 років)</span></p>
+                                    <p class="shift-card__date">10/06/2026 - 20/06/2026 <br>(10 днів)</p>
+                                    <p class="shift-card__desc">Опис зміни, для кого вона, чим особлива.</p>
+                                    <div class="shift-card__price">2.000</div>
+                                    <img src="/assets/img/shift-card-photo.png" alt="Зміна" class="shift-card__img" />
+                                </div>
+                                <button class="btn__purple">забронювати зміну</button>
+                            </div>
+                            <div class="shift-card" data-aos="flip-right">
+                                <div class="shift-card__info">
+                                    <p class="shift-card__label">Ліли на дачі <span>(13-17 років)</span></p>
+                                    <p class="shift-card__date">10/06/2026 - 20/06/2026 <br>(10 днів)</p>
+                                    <p class="shift-card__desc">Опис зміни, для кого вона, чим особлива.</p>
+                                    <div class="shift-card__price">2.000</div>
+                                    <img src="/assets/img/shift-card-photo.png" alt="Зміна" class="shift-card__img" />
+                                </div>
+                                <button class="btn__purple">забронювати зміну</button>
+                            </div>
+                            <div class="shift-card" data-aos="flip-right">
+                                <div class="shift-card__info">
+                                    <p class="shift-card__label">Ліли на дачі <span>(13-17 років)</span></p>
+                                    <p class="shift-card__date">10/06/2026 - 20/06/2026 <br>(10 днів)</p>
+                                    <p class="shift-card__desc">Опис зміни, для кого вона, чим особлива.</p>
+                                    <div class="shift-card__price">2.000</div>
+                                    <img src="/assets/img/shift-card-photo.png" alt="Зміна" class="shift-card__img" />
+                                </div>
+                                <button class="btn__purple">забронювати зміну</button>
+                            </div>
+                            <div class="shift-card" data-aos="flip-right">
+                                <div class="shift-card__info">
+                                    <p class="shift-card__label">Ліли на дачі <span>(13-17 років)</span></p>
+                                    <p class="shift-card__date">10/06/2026 - 20/06/2026 <br>(10 днів)</p>
+                                    <p class="shift-card__desc">Опис зміни, для кого вона, чим особлива.</p>
+                                    <div class="shift-card__price">2.000</div>
+                                    <img src="/assets/img/shift-card-photo.png" alt="Зміна" class="shift-card__img" />
+                                </div>
+                                <button class="btn__purple">забронювати зміну</button>
+                            </div>
+                            <div class="shift-card" data-aos="flip-right">
+                                <div class="shift-card__info">
+                                    <p class="shift-card__label">Ліли на дачі <span>(13-17 років)</span></p>
+                                    <p class="shift-card__date">10/06/2026 - 20/06/2026 <br>(10 днів)</p>
+                                    <p class="shift-card__desc">Опис зміни, для кого вона, чим особлива.</p>
+                                    <div class="shift-card__price">2.000</div>
+                                    <img src="/assets/img/shift-card-photo.png" alt="Зміна" class="shift-card__img" />
+                                </div>
+                                <button class="btn__purple">забронювати зміну</button>
+                            </div>
+                            <div class="shift-card" data-aos="flip-right">
+                                <div class="shift-card__info">
+                                    <p class="shift-card__label">Ліли на дачі <span>(13-17 років)</span></p>
+                                    <p class="shift-card__date">10/06/2026 - 20/06/2026 <br>(10 днів)</p>
+                                    <p class="shift-card__desc">Опис зміни, для кого вона, чим особлива.</p>
+                                    <div class="shift-card__price">2.000</div>
+                                    <img src="/assets/img/shift-card-photo.png" alt="Зміна" class="shift-card__img" />
+                                </div>
+                                <button class="btn__purple">забронювати зміну</button>
+                            </div>
+                            <div class="shift-card" data-aos="flip-right">
+                                <div class="shift-card__info">
+                                    <p class="shift-card__label">Ліли на дачі <span>(13-17 років)</span></p>
+                                    <p class="shift-card__date">10/06/2026 - 20/06/2026 <br>(10 днів)</p>
+                                    <p class="shift-card__desc">Опис зміни, для кого вона, чим особлива.</p>
+                                    <div class="shift-card__price">2.000</div>
+                                    <img src="/assets/img/shift-card-photo.png" alt="Зміна" class="shift-card__img" />
+                                </div>
+                                <button class="btn__purple">забронювати зміну</button>
+                            </div>
+
+                        </div>
+
+                        <div class="buttons" data-aos="fade-up">
+                            <div class="pagination__arrow">
+                                <svg width="43" height="21" viewBox="0 0 43 21" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M41.603 10.267C41.603 10.2932 41.603 10.3194 34.6993 10.6341C27.7956 10.9489 13.9882 11.5513 7.1311 12.1592C0.273993 12.7671 0.785592 13.3622 1.84437 14.047C7.25307 17.5449 11.2206 18.4855 11.5975 18.7829C14.1054 20.7622 4.82847 15.3542 1.52751 13.5004C0.457713 12.8996 1.23803 12.119 1.91382 11.6189C3.29603 10.7005 4.94145 9.22341 7.52808 6.64547C9.1971 5.11366 11.5897 3.12784 14.2087 0.99999"
+                                        stroke="white" stroke-width="2" stroke-linecap="round" />
+                                </svg>
+                            </div>
+                            <div class="pagination__arrow">
+                                <svg width="43" height="21" viewBox="0 0 43 21" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M1 9.94487C1 9.91868 1 9.89249 7.9037 9.57776C14.8074 9.26304 28.6148 8.66058 35.4719 8.05268C42.329 7.44478 41.8174 6.84969 40.7587 6.16495C35.35 2.66703 31.3824 1.7264 31.0055 1.42897C28.4976 -0.550308 37.7746 4.8577 41.0755 6.71148C42.1453 7.31227 41.365 8.09295 40.6892 8.59305C39.307 9.51144 37.6616 10.9885 35.0749 13.5664C33.4059 15.0983 31.0133 17.0841 28.3944 19.2119"
+                                        stroke="white" stroke-width="2" stroke-linecap="round" />
+                                </svg>
+
+                            </div>
+                        </div>
+
+                        <div class="pagination" data-aos="fade-up">
+                            <button class="pagination__page active">1</button>
+                            <button class="pagination__page">2</button>
+                            <button class="pagination__page">3</button>
+                            <span class="pagination__dots">...</span>
+                            <button class="pagination__page">17</button>
+                            <button class="pagination__page">18</button>
+                            <button class="pagination__page">19</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="gallery-lightbox">
+            <div class="gallery-lightbox__bg bg1">
+                <img src="/assets/img/background-shapes1.png" alt="" aria-hidden="true">
+            </div>
+            <div class="gallery-lightbox__bg bg2">
+                <img src="/assets/img/background-shapes2.png" alt="" aria-hidden="true">
+            </div>
+
+            <div class="gallery-lightbox__inner">
+                <button class="lightbox-close">
+                    <svg width="33" height="30" viewBox="0 0 33 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M1.25 1.25L31.5778 26.8044M1.25 28.5833L31.5778 1.25" stroke="#9090FF"
+                            stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                </button>
+                <div class="swiper lightbox-swiper">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide">
+                            <img src="/assets/img/base.jpg">
+                        </div>
+
+                        <div class="swiper-slide">
+                            <img src="/assets/img/base.jpg">
+                        </div>
+
+                        <div class="swiper-slide">
+                            <img src="/assets/img/base.jpg">
+                        </div>
+
+                        <div class="swiper-slide">
+                            <img src="/assets/img/base.jpg">
+                        </div>
+
+                        <div class="swiper-slide">
+                            <img src="/assets/img/base.jpg">
+                        </div>
+
+                        <div class="swiper-slide">
+                            <img src="/assets/img/base.jpg">
+                        </div>
+
+                        <div class="swiper-slide">
+                            <img src="/assets/img/base.jpg">
+                        </div>
+
+                        <div class="swiper-slide">
+                            <img src="/assets/img/base.jpg">
+                        </div>
+
+                    </div>
+
+                    <div class="buttons">
+                        <div class="swiper-button-prev lightbox-prev">
+                            <svg width="43" height="21" viewBox="0 0 43 21" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M41.603 10.267C41.603 10.2932 41.603 10.3194 34.6993 10.6341C27.7956 10.9489 13.9882 11.5513 7.1311 12.1592C0.273993 12.7671 0.785592 13.3622 1.84437 14.047C7.25307 17.5449 11.2206 18.4855 11.5975 18.7829C14.1054 20.7622 4.82847 15.3542 1.52751 13.5004C0.457713 12.8996 1.23803 12.119 1.91382 11.6189C3.29603 10.7005 4.94145 9.22341 7.52808 6.64547C9.1971 5.11366 11.5897 3.12784 14.2087 0.99999"
+                                    stroke="white" stroke-width="2" stroke-linecap="round" />
+                            </svg>
+                        </div>
+                        <div class="swiper-button-next lightbox-next">
+                            <svg width="43" height="21" viewBox="0 0 43 21" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M1 9.94487C1 9.91868 1 9.89249 7.9037 9.57776C14.8074 9.26304 28.6148 8.66058 35.4719 8.05268C42.329 7.44478 41.8174 6.84969 40.7587 6.16495C35.35 2.66703 31.3824 1.7264 31.0055 1.42897C28.4976 -0.550308 37.7746 4.8577 41.0755 6.71148C42.1453 7.31227 41.365 8.09295 40.6892 8.59305C39.307 9.51144 37.6616 10.9885 35.0749 13.5664C33.4059 15.0983 31.0133 17.0841 28.3944 19.2119"
+                                    stroke="white" stroke-width="2" stroke-linecap="round" />
+                            </svg>
+
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </main>
     <div class="footer_component"></div>
-
+   
     <script defer src="/assets/js/header.js"></script>
     <script defer src="/assets/js/footer.js"></script>
     <script defer src="/assets/js/swiper-bundle.min.js"></script>
     <script defer src="/assets/js/script.js"></script>
     <!-- тут підключаєм решта -->
-    <script defer src="/assets/js/counter.js"></script> 
+    <script defer src="/assets/js/counter.js"></script>
     <script defer src="/assets/js/swiper.js"></script>
+    <script defer src="/assets/js/regions-swiper.js"></script>
+    <script defer src="/assets/js/gallery.js"></script>
     <script defer src="/assets/js/aos.js"></script>
+    <script defer src="/assets/js/video.js"></script>
+    <script defer src="/assets/js/text.js"></script>
+    <script defer src="/assets/js/selector.js"></script>
+    <script defer src="/assets/js/double-range-input.js"></script>
+    <script defer src="/assets/js/popup.js"></script>
 
 </body>
 

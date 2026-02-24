@@ -1,46 +1,41 @@
 const footer = document.querySelectorAll('.footer_component')
 const footerComponent = `
-<footer>
-        <div class="footer-container">
-            <div class="footer-left">
-                <div class="footer-logo">
-                    <a href="/"><img src="/assets/img/logo_big.svg" alt="Global Study Logo"></a>
+ <footer>
+       
+        <div class="container">
+            <div class="grid2">
+                <div class="left">
+                    <a href="/" class="foot_logo">
+                        <img src="/assets/img/icons/logo_head_black.svg" alt="logo">
+                    </a>
+                    <ul class="foot_link">
+                        <li><a class="footer-link" href="/">всі зміни</a></li>
+                        <li><a class="footer-link" href="/">“про нас”</a></li>
+                        <li><a class="footer-link" href="/">policy privacy</a></li>
+
+                    </ul>
+                    <ul class="soc_link">
+                        <li><a class="purple-link" href="/">інстаграм</a></li>
+                        <li><a class="purple-link" href="/">тікток</a></li>
+                        <li><a class="purple-link" href="/">телеграм канал тощо</a></li>
+                    </ul>
                 </div>
-                <p class="footer-text desktop">© 2023 Global Study SK</p>
+                <form class="right">
+                    <h3>ПІДПИСАТИСЬ НА РОЗСИЛКУ</h3>
+                    <p>отримуйте актуальні пропозиції та оновлення змін</p>
+                    <input class="input" type="email" placeholder="ЕМЕЙЛ">
+                    <button class="btn__white" type="submit">надіслати</button>
+                </form>
             </div>
-            <div class="footer-right">
-                <ul class="footer-links">
-                    <li><a class="footer-link" href="/">Головна</a></li>
-                    <li><a class="footer-link" href="/universe.html">Університети</a></li>
-                    <li><a class="footer-link" href="/lang.html">Вивчення мови</a></li>
-                    <li><a class="footer-link" href="/service.html">Послуги</a></li>
-                    <li><a class="footer-link" href="/contact.html">Контакти</a></li>
-                </ul>
-                <ul class="footer-socials">
-                    <li><a class="footer-social" href="mailto:Globalstudysk@gmai.com">
-                        <img src="/assets/img/icons/email.svg" alt="Email"> Globalstudysk@gmai.com
-                    </a></li>
-                    <li><a class="footer-social" href="tel:+380986537201">
-                        <img src="/assets/img/icons/tel.svg" alt="Phone number"> +38 098 653 72 01
-                    </a></li>
-                    <li><a class="footer-social" href="https://instagram.com/globalstudysk" target="_blank">
-                        <img src="/assets/img/icons/instagram.svg" alt="Instagram"> @globalstudysk
-                    </a></li>
-                    <li><a class="footer-social" href="https://facebook.com/GlobalStudySk" target="_blank">
-                        <img src="/assets/img/icons/facebook.svg" alt="Facebook"> Global Study SK
-                    </a></li>
-                    <li><a class="footer-social" href="https://t.me/globalstudysk" target="_blank">
-                        <img src="/assets/img/icons/telegram.svg" alt="Telegram"> @globalstudysk
-                    </a></li>
-                </ul>
-                <a href="#" class="up-btn">
-                    <svg width="16" height="18" viewBox="0 0 16 18" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <path fill-rule="evenodd" clip-rule="evenodd" d="M0.318191 7.00761L7.23182 0.308326C7.65607 -0.102774 8.34392 -0.102774 8.76818 0.308326L15.6818 7.00761C16.1061 7.41871 16.1061 8.08524 15.6818 8.49634C15.2576 8.90744 14.5697 8.90744 14.1454 8.49634L9.08637 3.59411L9.08637 16.9473C9.08637 17.5287 8.59999 18 8 18C7.40001 18 6.91363 17.5287 6.91363 16.9473L6.91363 3.59411L1.85455 8.49634C1.4303 8.90744 0.742445 8.90744 0.318191 8.49634C-0.106064 8.08524 -0.106064 7.41871 0.318191 7.00761Z" fill="#222A3F"/>
-                    </svg>
-                </a>
-            </div>
-            <p class="footer-text mobile">© 2023 Global Study SK</p>
+
+
         </div>
+         <svg class="bg_icon" xmlns="http://www.w3.org/2000/svg" width="638" height="328" viewBox="0 0 638 328"
+            fill="none">
+            <path
+                d="M627.109 346.378C627.291 346.437 641.565 302.695 663.186 234.968C671.656 208.435 670.387 201.008 668.416 192.717C666.561 184.915 661.576 178.698 655.913 173.274C649.748 167.37 641.173 164.889 633.061 162.986C624.05 160.872 603.604 165.633 578.124 171.871C539.555 181.315 500.385 217.348 484.444 234.357C461.53 258.807 460.277 288.692 461.912 301.627C462.655 307.511 466.096 312.509 469.696 317.811C480.246 333.348 502.989 333.569 513.072 331.478C526.342 328.727 532.848 310.488 548.207 277.007C561.154 248.784 557.77 233.555 550.499 205.293C544.655 182.575 528.398 165.789 509.205 154.157C457.431 122.78 434.102 135.252 410.88 138.714C380.476 143.247 349.157 164.9 309.603 197.097C286.598 215.823 278.598 242.71 273.96 257.298C270.14 269.313 278.096 281.255 285.396 290.099C291.851 297.921 310.544 301.949 328.958 303.875C352.3 306.317 361.998 293.402 370.839 283.059C391.421 258.979 401.27 216.615 407.8 191.471C412.376 173.848 405.786 153.78 400.998 137.107C396.961 123.05 386.384 111.213 372.505 98.8677C357.498 85.5186 336.635 76.7216 317.554 69.0244C277.675 52.9366 244.019 57.9159 209.145 67.8615C173.054 78.1538 147.926 106.388 123.145 135.284C83.7211 181.257 81.2141 226.184 84.4337 239.076C87.1827 250.084 101.152 256.488 113.647 261.051C126.249 265.654 147.781 259.844 169.281 250.924C181.933 245.675 196.701 211.256 212.452 165.51C220.624 141.775 205.903 107.27 197.105 89.2751C193.276 81.4415 172.568 65.915 138.536 41.9058C85.2386 4.30594 59.9372 4.79539 42.5641 4.50845C27.1408 8.06897 16.7965 13.2246 11.0851 17.9187C8.49399 20.2677 6.52668 22.5494 4.49977 24.9003"
+                stroke="#FFC64C" stroke-width="9" stroke-linecap="round" />
+        </svg>
     </footer>`
 footer.forEach( (el) => {
   return el.innerHTML = footerComponent

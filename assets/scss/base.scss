@@ -7,13 +7,13 @@
 	list-style: none;
 }
 :root {
-    --trans: all 0.3s linear;
+	--trans: all 0.3s linear;
 }
 .container {
 	width: 100%;
 	max-width: 1440px;
 	margin: 0 auto;
-	padding: 0 130px;
+	padding: 0 70px;
 }
 .container_pd {
 	width: 100%;
@@ -69,35 +69,71 @@ img {
 	background: var(--color_black);
 }
 
-.btn_yellow{
-color: #FFF;
-font-family: Mariupol;
-font-size: 18px;
-font-style: normal;
-font-weight: 500;
-line-height: normal;	
-border-radius: 46px;
-background: #FFC64C;
-height: 40px;
-width: fit-content;
-padding-left: 24px;
-padding-right: 24px;
-display: flex;
-justify-content: center;
-align-items: center;
-cursor: pointer;
-transition: var(--trans);
-text-wrap: nowrap;
-border: none;
+.btn_yellow {
+	color: #fff;
+	font-family: Mariupol;
+	font-size: 18px;
+	font-style: normal;
+	font-weight: 500;
+	line-height: normal;
+	border-radius: 46px;
+	background: #ffc64c;
+	height: 40px;
+	width: fit-content;
+	padding-left: 24px;
+	padding-right: 24px;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	cursor: pointer;
+	transition: var(--trans);
+	text-wrap: nowrap;
+	border: none;
+}
+.purple-link {
+	color: #9090ff;
+	font-family: Mariupol;
+	font-size: 24px;
+	font-style: normal;
+	font-weight: 400;
+	line-height: normal;
+}
+.input {
+	width: 100%;
+	background: white;
+	border: none;
+	border-bottom: 1px solid #070738;
+	padding-bottom: 18px;
+	color: #9090ff;
+	font-family: Mariupol;
+	font-size: 19px;
+	font-style: normal;
+	font-weight: 700;
+	line-height: normal;
+	outline: none;
+	cursor: pointer;
+	transition: var(--trans);
+	&::placeholder {
+		color: #070738;
+		text-transform: uppercase;
+	}
+	&:active{
+		border-bottom: 1px solid #9090ff;
+	}
+	&:focus{
+		border-bottom: 1px solid #9090ff;
+	}
 }
 
 @media (hover: hover) and (pointer: fine) {
-	.btn_yellow:hover{
-		background: #9090FF;
+	.btn_yellow:hover {
+		background: #9090ff;
 	}
 	html .header-link:hover {
-		color: #9090FF;
-	 }
+		border-bottom: 1px solid white;
+	}
+	.footer-link:hover {
+		color: #9090ff;
+	}
 	// тут писати ховери (вони будуть лише для десктопа)
-	
 }

@@ -16,7 +16,7 @@
   width: 100%;
   max-width: 1440px;
   margin: 0 auto;
-  padding: 0 130px;
+  padding: 0 70px;
 }
 
 .container_pd {
@@ -80,14 +80,14 @@ img {
 }
 
 .btn_yellow {
-  color: #FFF;
+  color: #fff;
   font-family: Mariupol;
   font-size: 18px;
   font-style: normal;
   font-weight: 500;
   line-height: normal;
   border-radius: 46px;
-  background: #FFC64C;
+  background: #ffc64c;
   height: 40px;
   width: -webkit-fit-content;
   width: -moz-fit-content;
@@ -110,11 +110,67 @@ img {
   border: none;
 }
 
+.purple-link {
+  color: #9090ff;
+  font-family: Mariupol;
+  font-size: 24px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+}
+
+.input {
+  width: 100%;
+  background: white;
+  border: none;
+  border-bottom: 1px solid #070738;
+  padding-bottom: 18px;
+  color: #9090ff;
+  font-family: Mariupol;
+  font-size: 19px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+  outline: none;
+  cursor: pointer;
+  -webkit-transition: var(--trans);
+  transition: var(--trans);
+}
+.input::-webkit-input-placeholder {
+  color: #070738;
+  text-transform: uppercase;
+}
+.input::-moz-placeholder {
+  color: #070738;
+  text-transform: uppercase;
+}
+.input:-ms-input-placeholder {
+  color: #070738;
+  text-transform: uppercase;
+}
+.input::-ms-input-placeholder {
+  color: #070738;
+  text-transform: uppercase;
+}
+.input::placeholder {
+  color: #070738;
+  text-transform: uppercase;
+}
+.input:active {
+  border-bottom: 1px solid #9090ff;
+}
+.input:focus {
+  border-bottom: 1px solid #9090ff;
+}
+
 @media (hover: hover) and (pointer: fine) {
   .btn_yellow:hover {
-    background: #9090FF;
+    background: #9090ff;
   }
   html .header-link:hover {
-    color: #9090FF;
+    border-bottom: 1px solid white;
+  }
+  .footer-link:hover {
+    color: #9090ff;
   }
 }

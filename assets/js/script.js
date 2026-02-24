@@ -1,22 +1,35 @@
-// burger
 document.addEventListener("DOMContentLoaded", () => {
-	const burger = document.querySelector(".burger");
-	const mobileContainer = document.querySelector(".header-mobile-container");
-	const closeBtn = document.querySelector(".header-close");
-	const body = document.body;
 
-	if (burger && mobileContainer && closeBtn) {
-		burger.addEventListener("click", () => {
-			mobileContainer.classList.add("active");
-				body.style.overflow = "hidden";
-		});
+  const burger = document.querySelector(".hamburger");
+  const mobileContainer = document.querySelector(".header-mobile-container");
+  const closeBtn = document.querySelector(".header-close");
+  const body = document.body;
+  const headerContainer = document.querySelector(".header-container");
 
-		closeBtn.addEventListener("click", () => {
-			mobileContainer.classList.remove("active");
-			body.style.overflow = "";
-		});
-	}
+  if (burger && mobileContainer && closeBtn) {
+    burger.addEventListener("click", () => {
+      mobileContainer.classList.add("active");
+      body.style.overflow = "hidden";
+    });
+
+    closeBtn.addEventListener("click", () => {
+      mobileContainer.classList.remove("active");
+      body.style.overflow = "";
+    });
+  }
+
+  if (headerContainer) {
+    window.addEventListener("scroll", () => {
+      if (window.scrollY > 200) {
+        headerContainer.classList.add("active");
+      } else {
+        headerContainer.classList.remove("active");
+      }
+    });
+  }
+
 });
+
 
 
 document.addEventListener("DOMContentLoaded", () => {
