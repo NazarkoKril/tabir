@@ -12,7 +12,9 @@ document.addEventListener("DOMContentLoaded", () => {
             if (!startTime) startTime = timestamp;
             const progress = timestamp - startTime;
             const progressRatio = Math.min(progress / duration, 1);
-            const currentVal = Math.floor(progressRatio * target);
+         const decimals = target % 1 !== 0 ? 2 : 0;
+const currentVal = (progressRatio * target).toFixed(decimals);
+
             counter.innerHTML = currentVal + extra;
             if (progress < duration) requestAnimationFrame(step);
             else counter.innerHTML = target + extra;
